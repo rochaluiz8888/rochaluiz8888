@@ -1,49 +1,51 @@
 # Hi, I'm Luiz Rocha 👋
 
-**Google Cloud Executive — Financial Services**  
+**Senior Digital Account Executive @ Microsoft**  
 São Paulo, Brazil
 
-I help large financial institutions across Latin America turn cloud, data, and AI into measurable business outcomes.
+I help Brazilian organizations—across financial services and the real economy—move from AI experiments to responsible, trusted AI embedded in everyday work.
 
-With 20+ years across enterprise technology and executive sales, I connect strategy, architecture, and transformation to deliver digital programs at scale.
+With more than 20 years in enterprise technology across Microsoft, Google Cloud, Infosys, TIBCO, CSC, BearingPoint, and EDS, I bring a multi-cloud perspective to business transformation, security, governance, and scalable execution.
 
 ---
 
-## 🎯 Focus
+## 🎯 Current Focus
 
-- **Cloud strategy** — GCP-led modernization and digital transformation
-- **Generative AI** — Turning Gemini, Vertex AI, and ML capabilities into practical C-suite value
-- **Financial services** — Serving Tier-1 banks and financial institutions across Latin America
-- **Enterprise transformation** — Cloud migration, mainframe exits, architecture modernization, and vendor consolidation
-- **Strategic growth** — Building long-term partnerships and structuring complex, multi-million-dollar opportunities
+- **Enterprise AI adoption** — Moving from pilots to production with Copilot and AI agents
+- **Responsible AI** — Embedding security, governance, privacy, and trust from day one
+- **Financial services** — Banks, insurers, asset managers, payments, and market infrastructure
+- **Real economy** — Industry, energy, agribusiness, logistics, travel, and technology services
+- **Strategic accounts** — Connecting customer priorities with Microsoft specialists, partners, and customer success teams
 
 ## 🧭 Career Journey
 
-| Company | Role | Years |
+| Company | Role | Period |
 |---|---|---|
-| Google | Cloud Executive — Financial Services | 2024–Present |
-| Microsoft | Enterprise Account Executive | 2019–2024 |
-| TIBCO | Sales Director, LATAM South | 2017–2019 |
-| Infosys | Sales Director / Principal | 2012–2017 |
-| CSC | Solution Architecture Manager | 2007–2012 |
+| Microsoft | Senior Digital Account Executive | Oct 2026–Present |
+| Google | Google Cloud Executive — Financial Services | May 2024–Sep 2026 |
+| Microsoft | Enterprise Executive — Media, Telecommunications & CX Services | Nov 2019–May 2024 |
+| TIBCO | Sales Director — Latin America South | Sep 2017–Sep 2019 |
+| Infosys | Sales Director — Communications, Media & Entertainment / Principal | 2012–2017 |
+| CSC / BearingPoint / Atech | Solution Architecture Leadership & Software Architecture | 2007–2012 |
+| EDS / SynapSystem | Consultant & BI / Software Consultant | 2005–2007 |
 
-## 🛠️ Technology Landscape
+## 🛠️ Technology & Business Expertise
 
 ```text
-Cloud       Google Cloud Platform · Microsoft Azure
-AI / ML     Gemini · Vertex AI · Generative AI
-Architecture  SOA · Microservices · Enterprise Integration
-Development Java EE · JBoss · BEA · Drools · Documentum
-Methods     Agile · MEDDPICC · Strategic Account Planning
+AI / Cloud       Microsoft Copilot · Microsoft Cloud · AI agents · Google Cloud · Multi-cloud
+Transformation   Cloud adoption · Mainframe modernization · Digital strategy · Large-scale delivery
+Architecture     SOA · Microservices · Java EE · JBoss · BEA · EMC Documentum · Drools
+Sales            Strategic accounts · C-suite engagement · MEDDPICC · Partner orchestration
+Leadership       Solution architecture · Nearshore delivery · Customer success · Responsible AI
 ```
 
 ## 🌎 Languages
 
-🇧🇷 Portuguese — Native  ·  🇺🇸 English — Native/Bilingual  ·  🇪🇸 Spanish — Advanced  ·  🇮🇹 Italian — Professional
+🇧🇷 Portuguese — Native  ·  🇺🇸 English — Native/Bilingual  ·  🇪🇸 Spanish — Native/Bilingual  ·  🇮🇹 Italian — Professional
 
 ## 🎓 Education
 
-**B.S. in Information Systems** — Escola de Engenharia de Lins (Unilins), 2001–2005
+**Bachelor of Information Systems** — Centro Universitário de Lins (Unilins), 2001–2005
 
 ## 🔧 Open Source
 
@@ -53,8 +55,8 @@ I’m exploring how AI-assisted development can improve enterprise engineering a
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rochalfa88/)  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rochaluiz8888@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rochalfa88/)  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:luizrocha@microsoft.com)
 
 ---
 
-<sub>Technology can change the world and improve people's lives — and long-term partnerships make that impact possible.</sub>
+<sub>Views are my own. Technology matters when it changes how people and organizations work.</sub>
